@@ -1,0 +1,221 @@
+<html>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      background: #f2f4f8;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #0a1630;
+    "
+  >
+    <table
+      role="presentation"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      style="background: #f2f4f8; padding: 32px 12px"
+    >
+      <tr>
+        <td align="center">
+          <table
+            role="presentation"
+            width="600"
+            cellpadding="0"
+            cellspacing="0"
+            style="
+              max-width: 600px;
+              width: 100%;
+              background: #ffffff;
+              border-radius: 14px;
+              overflow: hidden;
+              border: 1px solid #e4e7ec;
+            "
+          >
+            <!-- Header -->
+            <tr>
+              <td style="background: #06122e; padding: 28px 32px">
+                <div
+                  style="
+                    font-size: 13px;
+                    letter-spacing: 2px;
+                    color: #8fb0ff;
+                    font-weight: bold;
+                  "
+                >
+                  FORTHZEN
+                </div>
+                <div
+                  style="
+                    font-size: 22px;
+                    color: #ffffff;
+                    font-weight: bold;
+                    margin-top: 8px;
+                  "
+                >
+                  New consultation request
+                </div>
+                <div style="font-size: 14px; color: #c7d1e6; margin-top: 6px">
+                  Received from the website contact form
+                </div>
+              </td>
+            </tr>
+
+            <!-- Who sent it -->
+            <tr>
+              <td style="padding: 28px 32px 8px">
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  style="font-size: 15px; line-height: 22px"
+                >
+                  <tr>
+                    <td
+                      width="110"
+                      style="
+                        padding: 10px 0;
+                        color: #667085;
+                        border-bottom: 1px solid #eef0f4;
+                      "
+                    >
+                      Name
+                    </td>
+                    <td
+                      style="
+                        padding: 10px 0;
+                        font-weight: bold;
+                        border-bottom: 1px solid #eef0f4;
+                      "
+                    >
+                      {name}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      style="
+                        padding: 10px 0;
+                        color: #667085;
+                        border-bottom: 1px solid #eef0f4;
+                      "
+                    >
+                      Company
+                    </td>
+                    <td
+                      style="padding: 10px 0; border-bottom: 1px solid #eef0f4"
+                    >
+                      {company}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      style="
+                        padding: 10px 0;
+                        color: #667085;
+                        border-bottom: 1px solid #eef0f4;
+                      "
+                    >
+                      Email
+                    </td>
+                    <td
+                      style="padding: 10px 0; border-bottom: 1px solid #eef0f4"
+                    >
+                      <a
+                        href="mailto:{email}"
+                        style="color: #2f5bff; text-decoration: none"
+                        >{email}</a
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      style="
+                        padding: 10px 0;
+                        color: #667085;
+                        border-bottom: 1px solid #eef0f4;
+                      "
+                    >
+                      Phone
+                    </td>
+                    <td
+                      style="padding: 10px 0; border-bottom: 1px solid #eef0f4"
+                    >
+                      {phone}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 10px 0; color: #667085">Service</td>
+                    <td style="padding: 10px 0">
+                      <span
+                        style="
+                          display: inline-block;
+                          background: #edf2ff;
+                          color: #2f5bff;
+                          font-size: 13px;
+                          font-weight: bold;
+                          padding: 4px 12px;
+                          border-radius: 999px;
+                        "
+                        >{service}</span
+                      >
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Their message -->
+            <tr>
+              <td style="padding: 16px 32px 8px">
+                <div
+                  style="
+                    font-size: 12px;
+                    letter-spacing: 1px;
+                    color: #667085;
+                    font-weight: bold;
+                    text-transform: uppercase;
+                    margin-bottom: 10px;
+                  "
+                >
+                  Project details
+                </div>
+                <div
+                  style="
+                    background: #f5f7fa;
+                    border-left: 4px solid #2f5bff;
+                    border-radius: 8px;
+                    padding: 16px 18px;
+                    font-size: 15px;
+                    line-height: 24px;
+                  "
+                >
+                  {message}
+                </div>
+              </td>
+            </tr>
+
+            <!-- Reply button -->
+            <tr>
+              <td style="padding: 24px 32px 32px">
+                <a
+                  href="mailto:{email}?subject=Re:%20Your%20consultation%20request"
+                  style="
+                    display: inline-block;
+                    background: #2f5bff;
+                    color: #ffffff;
+                    font-size: 15px;
+                    font-weight: bold;
+                    text-decoration: none;
+                    padding: 13px 26px;
+                    border-radius: 10px;
+                  "
+                  >Reply to {name}</a
+                >
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
