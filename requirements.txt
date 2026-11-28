@@ -1,9 +1,0 @@
-fastapi
-uvicorn
-python-multipart
-pydantic-settings
-loguru
-phonenumbers
-python-jose
-aiosqlite
-aiosmtplib
